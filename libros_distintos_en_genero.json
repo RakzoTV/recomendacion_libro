@@ -1,0 +1,227 @@
+[
+  {
+    "titulo": "Dune",
+    "isbn": "978-0-441-17271-9",
+    "autor": "Frank Herbert",
+    "editorial": "Ace Books",
+    "sinopsis": "En el árido planeta Arrakis, Paul Atreides se ve envuelto en una intriga política y religiosa por el control de la 'especia', la sustancia más valiosa del universo.",
+    "añoPublicacion": 1965,
+    "genero": ["Ciencia Ficción", "Política"],
+    "idioma": "inglés",
+    "palabrasClave": ["ecología", "política", "mesías", "imperio"],
+    "formatos": [
+      { "tipo": "fisico", "precio": 22.99, "stock": 50, "disponible": true, "paginas": 896, "peso": 900 },
+      { "tipo": "ebook", "precio": 11.99, "disponible": true, "tamaño": 5.8 }
+    ]
+  },
+  {
+    "titulo": "Fundación",
+    "isbn": "978-0-553-29335-7",
+    "autor": "Isaac Asimov",
+    "editorial": "Bantam Spectra",
+    "sinopsis": "Un matemático predice la caída de un imperio galáctico y crea una 'Fundación' para preservar el conocimiento humano y acortar la era de oscuridad.",
+    "añoPublicacion": 1951,
+    "genero": ["Ciencia Ficción", "Sociología"],
+    "idioma": "inglés",
+    "palabrasClave": ["psicohistoria", "imperio", "colapso", "conocimiento"],
+    "formatos": [
+      { "tipo": "fisico", "precio": 18.00, "stock": 65, "disponible": true, "paginas": 256, "peso": 350 },
+      { "tipo": "ebook", "precio": 9.99, "disponible": true, "tamaño": 3.1 }
+    ]
+  },
+  {
+    "titulo": "1984",
+    "isbn": "978-0-452-28423-4",
+    "autor": "George Orwell",
+    "editorial": "Signet Classics",
+    "sinopsis": "Winston Smith vive en un estado totalitario donde el 'Gran Hermano' vigila todo y el pensamiento independiente es un crimen.",
+    "añoPublicacion": 1949,
+    "genero": ["Distopía", "Ficción Política", "Ciencia Ficción"],
+    "idioma": "inglés",
+    "palabrasClave": ["totalitarismo", "vigilancia", "control", "neolengua"],
+    "formatos": [
+      { "tipo": "fisico", "precio": 15.99, "stock": 100, "disponible": true, "paginas": 328, "peso": 410 },
+      { "tipo": "ebook", "precio": 8.99, "disponible": true, "tamaño": 2.5 }
+    ]
+  },
+  {
+    "titulo": "Un mundo feliz",
+    "isbn": "978-0-06-085052-4",
+    "autor": "Aldous Huxley",
+    "editorial": "Harper Perennial",
+    "sinopsis": "Una sociedad futurista que ha alcanzado la estabilidad eliminando las emociones, la familia y el individualismo a través de la ingeniería genética y el condicionamiento.",
+    "añoPublicacion": 1932,
+    "genero": ["Distopía", "Ciencia Ficción", "Sátira"],
+    "idioma": "inglés",
+    "palabrasClave": ["sociedad", "control", "tecnología", "utopía"],
+    "formatos": [
+      { "tipo": "fisico", "precio": 16.50, "stock": 80, "disponible": true, "paginas": 288, "peso": 380 },
+      { "tipo": "ebook", "precio": 9.49, "disponible": true, "tamaño": 2.9 }
+    ]
+  },
+  {
+    "titulo": "El resplandor",
+    "isbn": "978-0-385-12167-5",
+    "autor": "Stephen King",
+    "editorial": "Doubleday",
+    "sinopsis": "Un escritor y su familia se mudan a un hotel aislado durante el invierno, donde fuerzas sobrenaturales malignas y el aislamiento comienzan a destrozar su cordura.",
+    "añoPublicacion": 1977,
+    "genero": ["Terror", "Horror Psicológico"],
+    "idioma": "inglés",
+    "palabrasClave": ["hotel", "aislamiento", "sobrenatural", "locura"],
+    "formatos": [
+      { "tipo": "fisico", "precio": 23.00, "stock": 60, "disponible": true, "paginas": 447, "peso": 650 },
+      { "tipo": "ebook", "precio": 10.99, "disponible": true, "tamaño": 4.5 }
+    ]
+  },
+  {
+    "titulo": "Frankenstein o el moderno Prometeo",
+    "isbn": "978-0-14-143947-1",
+    "autor": "Mary Shelley",
+    "editorial": "Penguin Classics",
+    "sinopsis": "El joven científico Victor Frankenstein crea una criatura sensible en un experimento poco ortodoxo, pero se horroriza de su creación y la abandona, con trágicas consecuencias.",
+    "añoPublicacion": 1818,
+    "genero": ["Terror", "Gótico", "Ciencia Ficción"],
+    "idioma": "inglés",
+    "palabrasClave": ["creación", "monstruo", "ciencia", "moralidad"],
+    "formatos": [
+      { "tipo": "fisico", "precio": 14.99, "stock": 90, "disponible": true, "paginas": 288, "peso": 390 },
+      { "tipo": "ebook", "precio": 5.99, "disponible": true, "tamaño": 2.1 }
+    ]
+  },
+  {
+    "titulo": "Perdida",
+    "isbn": "978-0-307-58836-4",
+    "autor": "Gillian Flynn",
+    "editorial": "Crown Publishing Group",
+    "sinopsis": "En su quinto aniversario de bodas, Amy Dunne desaparece. Su esposo, Nick, se convierte en el principal sospechoso, y la investigación revela una compleja red de secretos y mentiras.",
+    "añoPublicacion": 2012,
+    "genero": ["Thriller Psicológico", "Suspenso"],
+    "idioma": "inglés",
+    "palabrasClave": ["desaparición", "matrimonio", "mentiras", "giro"],
+    "formatos": [
+      { "tipo": "fisico", "precio": 20.00, "stock": 70, "disponible": true, "paginas": 432, "peso": 550 },
+      { "tipo": "ebook", "precio": 11.99, "disponible": true, "tamaño": 4.1 }
+    ]
+  },
+  {
+    "titulo": "El silencio de los corderos",
+    "isbn": "978-0-312-02282-5",
+    "autor": "Thomas Harris",
+    "editorial": "St. Martin's Press",
+    "sinopsis": "La agente del FBI Clarice Starling debe entrevistar al brillante pero demente psiquiatra caníbal, Dr. Hannibal Lecter, para obtener ayuda en la captura de otro asesino en serie.",
+    "añoPublicacion": 1988,
+    "genero": ["Thriller Psicológico", "Crimen", "Terror"],
+    "idioma": "inglés",
+    "palabrasClave": ["FBI", "asesino en serie", "psicópata", "caníbal"],
+    "formatos": [
+      { "tipo": "fisico", "precio": 19.50, "stock": 55, "disponible": true, "paginas": 367, "peso": 480 },
+      { "tipo": "ebook", "precio": 10.49, "disponible": true, "tamaño": 3.9 }
+    ]
+  },
+  {
+    "titulo": "Los pilares de la Tierra",
+    "isbn": "978-0-451-22524-5",
+    "autor": "Ken Follett",
+    "editorial": "Signet",
+    "sinopsis": "Ambientada en la Inglaterra del siglo XII, la novela narra la construcción de una catedral en la ciudad ficticia de Kingsbridge, entrelazando las vidas de reyes, nobles, monjes y artesanos.",
+    "añoPublicacion": 1989,
+    "genero": ["Novela Histórica", "Ficción"],
+    "idioma": "inglés",
+    "palabrasClave": ["Edad Media", "catedral", "arquitectura", "intriga"],
+    "formatos": [
+      { "tipo": "fisico", "precio": 25.00, "stock": 40, "disponible": true, "paginas": 973, "peso": 1100 },
+      { "tipo": "ebook", "precio": 13.99, "disponible": true, "tamaño": 7.2 }
+    ]
+  },
+  {
+    "titulo": "Yo, Claudio",
+    "isbn": "978-0-679-72477-3",
+    "autor": "Robert Graves",
+    "editorial": "Vintage",
+    "sinopsis": "Una autobiografía ficticia del emperador romano Claudio, quien narra la historia de la dinastía Julio-Claudia y los reinados de Augusto, Tiberio y Calígula, marcados por la intriga y el asesinato.",
+    "añoPublicacion": 1934,
+    "genero": ["Novela Histórica", "Biografía Ficticia"],
+    "idioma": "inglés",
+    "palabrasClave": ["Roma", "emperador", "intriga", "dinastía"],
+    "formatos": [
+      { "tipo": "fisico", "precio": 17.00, "stock": 60, "disponible": true, "paginas": 464, "peso": 510 },
+      { "tipo": "ebook", "precio": 9.99, "disponible": true, "tamaño": 4.0 }
+    ]
+  },
+  {
+    "titulo": "Sapiens: De animales a dioses",
+    "isbn": "978-0-06-231609-7",
+    "autor": "Yuval Noah Harari",
+    "editorial": "Harper",
+    "sinopsis": "Un recorrido por la historia de la humanidad, desde la evolución del Homo sapiens en la Edad de Piedra hasta las revoluciones política y tecnológica del siglo XXI.",
+    "añoPublicacion": 2011,
+    "genero": ["No Ficción", "Historia", "Antropología", "Divulgación"],
+    "idioma": "hebreo",
+    "palabrasClave": ["humanidad", "evolución", "historia", "sociedad"],
+    "formatos": [
+      { "tipo": "fisico", "precio": 24.99, "stock": 120, "disponible": true, "paginas": 464, "peso": 680 },
+      { "tipo": "ebook", "precio": 12.99, "disponible": true, "tamaño": 10.5 }
+    ]
+  },
+  {
+    "titulo": "Steve Jobs",
+    "isbn": "978-1-4516-4853-9",
+    "autor": "Walter Isaacson",
+    "editorial": "Simon & Schuster",
+    "sinopsis": "La biografía autorizada del cofundador de Apple, basada en más de cuarenta entrevistas con Jobs y más de cien con familiares, amigos, adversarios y colegas.",
+    "añoPublicacion": 2011,
+    "genero": ["No Ficción", "Biografía", "Tecnología"],
+    "idioma": "inglés",
+    "palabrasClave": ["Apple", "tecnología", "innovación", "biografía"],
+    "formatos": [
+      { "tipo": "fisico", "precio": 30.00, "stock": 75, "disponible": true, "paginas": 656, "peso": 950 },
+      { "tipo": "ebook", "precio": 14.99, "disponible": true, "tamaño": 15.3 }
+    ]
+  },
+  {
+    "titulo": "Tokio Blues (Norwegian Wood)",
+    "isbn": "978-0-375-70402-4",
+    "autor": "Haruki Murakami",
+    "editorial": "Vintage International",
+    "sinopsis": "Toru Watanabe rememora sus días de estudiante en Tokio en los años 60, recordando su difícil relación con dos mujeres: la bella pero problemática Naoko y la extrovertida Midori.",
+    "añoPublicacion": 1987,
+    "genero": ["Ficción Contemporánea", "Bildungsroman", "Ficción Literaria"],
+    "idioma": "japonés",
+    "palabrasClave": ["nostalgia", "amor", "pérdida", "Tokio"],
+    "formatos": [
+      { "tipo": "fisico", "precio": 18.99, "stock": 85, "disponible": true, "paginas": 296, "peso": 400 },
+      { "tipo": "ebook", "precio": 10.99, "disponible": true, "tamaño": 3.4 }
+    ]
+  },
+  {
+    "titulo": "Rebelión en la granja",
+    "isbn": "978-0-452-28424-1",
+    "autor": "George Orwell",
+    "editorial": "Signet Classics",
+    "sinopsis": "Los animales de una granja expulsan a sus dueños humanos y establecen su propio gobierno, que gradualmente se corrompe y se convierte en una tiranía.",
+    "añoPublicacion": 1945,
+    "genero": ["Clásico", "Sátira Política", "Alegoría"],
+    "idioma": "inglés",
+    "palabrasClave": ["revolución", "corrupción", "tiranía", "alegoría"],
+    "formatos": [
+      { "tipo": "fisico", "precio": 12.00, "stock": 110, "disponible": true, "paginas": 144, "peso": 200 },
+      { "tipo": "ebook", "precio": 4.99, "disponible": true, "tamaño": 1.2 }
+    ]
+  },
+  {
+    "titulo": "Hojas de hierba",
+    "isbn": "978-0-14-042451-8",
+    "autor": "Walt Whitman",
+    "editorial": "Penguin Classics",
+    "sinopsis": "Una vasta colección de poemas que celebran la naturaleza, la democracia, el 'yo' y la experiencia humana en todas sus formas. Es una obra fundamental de la poesía estadounidense.",
+    "añoPublicacion": 1855,
+    "genero": ["Poesía", "Clásico", "Trascendentalismo"],
+    "idioma": "inglés",
+    "palabrasClave": ["poesía", "América", "individualismo", "naturaleza"],
+    "formatos": [
+      { "tipo": "fisico", "precio": 19.99, "stock": 45, "disponible": true, "paginas": 912, "peso": 980 },
+      { "tipo": "ebook", "precio": 7.99, "disponible": true, "tamaño": 5.0 }
+    ]
+  }
+]

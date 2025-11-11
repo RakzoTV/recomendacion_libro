@@ -1,0 +1,92 @@
+[
+  {
+    "titulo": "El nombre del viento",
+    "isbn": "978-84-9838-236-3",
+    "autor": "Patrick Rothfuss",
+    "editorial": "DAW Books",
+    "sinopsis": "Kvothe relata su vida desde sus humildes orígenes hasta convertirse en una figura legendaria en el mundo de la magia y el conocimiento.",
+    "añoPublicacion": 2007,
+    "genero": ["Fantasía", "Aventura", "Drama"],
+    "idioma": "español",
+    "palabrasClave": ["magia", "universidad", "leyenda", "misterio"],
+    "formatos": [
+      { "tipo": "fisico", "precio": 24.99, "stock": 60, "disponible": true, "paginas": 872, "peso": 950 },
+      { "tipo": "ebook", "precio": 12.99, "disponible": true, "tamaño": 6.4 }
+    ]
+  },
+  {
+    "titulo": "La sombra del viento",
+    "isbn": "978-84-08-03600-5",
+    "autor": "Carlos Ruiz Zafón",
+    "editorial": "Planeta",
+    "sinopsis": "Un joven descubre un libro maldito que lo arrastra a un laberinto de secretos, amor y tragedia en la Barcelona de la posguerra.",
+    "añoPublicacion": 2001,
+    "genero": ["Fantasía", "Misterio", "Drama"],
+    "idioma": "español",
+    "palabrasClave": ["misterio", "literatura", "Barcelona", "memoria"],
+    "formatos": [
+      { "tipo": "fisico", "precio": 22.50, "stock": 45, "disponible": true, "paginas": 576, "peso": 600 },
+      { "tipo": "ebook", "precio": 10.99, "disponible": true, "tamaño": 4.9 }
+    ]
+  },
+  {
+    "titulo": "El señor de los anillos: La comunidad del anillo",
+    "isbn": "978-0-618-00222-8",
+    "autor": "J.R.R. Tolkien",
+    "editorial": "HarperCollins",
+    "sinopsis": "Frodo Bolsón emprende un viaje épico para destruir un anillo con el poder de someter al mundo a la oscuridad.",
+    "añoPublicacion": 1954,
+    "genero": ["Fantasía", "Aventura", "Épico"],
+    "idioma": "inglés",
+    "palabrasClave": ["anillo", "aventura", "amistad", "batalla"],
+    "formatos": [
+      { "tipo": "fisico", "precio": 25.99, "stock": 70, "disponible": true, "paginas": 480, "peso": 800 },
+      { "tipo": "ebook", "precio": 11.99, "disponible": true, "tamaño": 5.1 }
+    ]
+  },
+  {
+    "titulo": "La historia interminable",
+    "isbn": "978-84-450-7179-5",
+    "autor": "Michael Ende",
+    "editorial": "Alfaguara",
+    "sinopsis": "Bastián se adentra en un libro mágico que lo lleva al reino de Fantasía, donde debe salvarlo de la Nada.",
+    "añoPublicacion": 1979,
+    "genero": ["Fantasía", "Aventura", "Drama"],
+    "idioma": "español",
+    "palabrasClave": ["imaginación", "fantasía", "valentía", "realidad"],
+    "formatos": [
+      { "tipo": "fisico", "precio": 21.00, "stock": 55, "disponible": true, "paginas": 448, "peso": 520 },
+      { "tipo": "ebook", "precio": 9.49, "disponible": true, "tamaño": 4.2 }
+    ]
+  },
+  {
+    "titulo": "Las crónicas de Narnia: El león, la bruja y el armario",
+    "isbn": "978-0-06-447104-6",
+    "autor": "C.S. Lewis",
+    "editorial": "HarperCollins",
+    "sinopsis": "Cuatro hermanos descubren un mundo mágico en un armario y se unen a un león para derrotar a una reina malvada.",
+    "añoPublicacion": 1950,
+    "genero": ["Fantasía", "Aventura", "Infantil"],
+    "idioma": "inglés",
+    "palabrasClave": ["magia", "niños", "batalla", "redención"],
+    "formatos": [
+      { "tipo": "fisico", "precio": 18.99, "stock": 90, "disponible": true, "paginas": 208, "peso": 300 },
+      { "tipo": "ebook", "precio": 6.99, "disponible": true, "tamaño": 2.8 }
+    ]
+  },
+  {
+    "titulo": "La princesa prometida",
+    "isbn": "978-0-15-603515-6",
+    "autor": "William Goldman",
+    "editorial": "Harcourt Brace",
+    "sinopsis": "Una historia épica de amor verdadero, aventuras, espadachines, gigantes y milagros.",
+    "añoPublicacion": 1973,
+    "genero": ["Fantasía", "Aventura", "Romance"],
+    "idioma": "inglés",
+    "palabrasClave": ["amor", "espadas", "aventura", "humor"],
+    "formatos": [
+      { "tipo": "fisico", "precio": 20.00, "stock": 65, "disponible": true, "paginas": 456, "peso": 480 },
+      { "tipo": "ebook", "precio": 8.49, "disponible": true, "tamaño": 3.6 }
+    ]
+  }
+]
